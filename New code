@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Language Interpreter</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="min-h-screen bg-gray-100 flex flex-col items-center p-6">
+  <h1 class="text-2xl font-bold mb-6">Sign Language Interpreter</h1>
+
+  <!-- Split Layout -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-6xl">
+    <!-- Left Side: Camera Placeholder -->
+    <div class="flex flex-col items-center justify-center bg-gray-300 rounded-2xl shadow-md p-4 h-[400px]">
+      <span class="text-gray-700">Camera Feed Placeholder</span>
+    </div>
+
+    <!-- Right Side: Output Panel -->
+    <div class="bg-white rounded-2xl shadow-md p-6 flex flex-col justify-between">
+      <div>
+        <h2 class="text-lg font-semibold mb-2">Recognized Text:</h2>
+        <p class="text-gray-800 text-xl mb-4">Waiting for gesture...</p>
+      </div>
+
+      <!-- Extra Features -->
+      <div class="space-y-3">
+        <!-- History Section -->
+        <div class="border-t pt-3">
+          <h3 class="font-semibold text-gray-700 mb-1">History</h3>
+          <ul class="list-disc list-inside text-gray-600 text-sm space-y-1">
+            <li>Hello</li>
+            <li>How are you?</li>
+            <li>Goodbye</li>
+          </ul>
+        </div>
+
+        <!-- Control Buttons -->
+        <div class="flex space-x-3">
+          <button class="px-4 py-2 bg-blue-500 text-white rounded-lg shadow hover:bg-blue-600">
+            Start Recognition
+          </button>
+          <button class="px-4 py-2 bg-red-500 text-white rounded-lg shadow hover:bg-red-600">
+            Clear Output
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
